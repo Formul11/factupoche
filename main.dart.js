@@ -10998,9 +10998,8 @@ s=p}for(;;)switch(s){case 0:h=B.bF("^\\d{5}$",!0,!1)
 if(!h.b.test(a)){q=B.b([],t.s)
 s=1
 break}p=4
-h=t.N
 s=7
-return B.p(B.bp7(B.F6("https","geo.api.gouv.fr","/communes",B.a4(["codePostal",a,"fields","nom"],h,t.z)),B.a4([B.k("User-Agent",A.r),B.k("FactuPoche/1.0",A.r)],h,h)).MO(A.ah5),$async$b9V)
+return B.p(B.bp7(B.F6("https","geo.api.gouv.fr","/communes",B.a4(["codePostal",a,"fields","nom"],t.N,t.z)),null).MO(A.ah5),$async$b9V)
 case 7:n=c
 if(n.b!==200){m=B.b([],t.s)
 q=m
@@ -12187,18 +12186,17 @@ s=1
 break}p=B.bF("^[\\d ]+$",!0,!1)
 if(p.b.test(j))p=B.ah(j," ","")
 else p=j
-o=t.N
 s=3
-return B.p(B.bp7(B.F6("https","recherche-entreprises.api.gouv.fr","/search",B.a4(["q",p,"per_page","10","etat_administratif","A"],o,t.z)),B.a4(["User-Agent","FactuPoche/1.0"],o,o)).MO(A.agX),$async$amW)
-case 3:n=c
-p=n.b
+return B.p(B.bp7(B.F6("https","recherche-entreprises.api.gouv.fr","/search",B.a4(["q",p,"per_page","10","etat_administratif","A"],t.N,t.z)),null).MO(A.agX),$async$amW)
+case 3:o=c
+p=o.b
 if(p!==200)throw B.i(B.dN("L'annuaire ne r\xe9pond pas (erreur "+p+")."))
 p=t.f
-m=t.kc.a(p.a(A.ez.K8(A.b2.h9(n.w),null)).h(0,"results"))
-if(m==null)m=[]
-o=B.b([],t.dF)
-for(p=J.baA(m,p),l=J.bz(p.a),p=p.$ti,k=new B.kt(l,p.i("kt<1>")),p=p.c;k.t();)o.push(new B.b9x(p.a(l.gR())).$0())
-q=o
+n=t.kc.a(p.a(A.ez.K8(A.b2.h9(o.w),null)).h(0,"results"))
+if(n==null)n=[]
+m=B.b([],t.dF)
+for(p=J.baA(n,p),l=J.bz(p.a),p=p.$ti,k=new B.kt(l,p.i("kt<1>")),p=p.c;k.t();)m.push(new B.b9x(p.a(l.gR())).$0())
+q=m
 s=1
 break
 case 1:return B.w(q,r)}})
@@ -112961,7 +112959,6 @@ Is(a,b,c){return this.aJ9(a,b,c)},
 aJ9(a,b,c){var s=0,r=B.y(t.Wd),q,p=this,o,n
 var $async$Is=B.u(function(d,e){if(d===1)return B.v(e,r)
 for(;;)switch(s){case 0:o=B.bAT(a,b)
-if(c!=null)o.r.U(0,c)
 n=B
 s=3
 return B.p(p.lf(o),$async$Is)
