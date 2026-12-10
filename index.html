@@ -45,6 +45,21 @@
   <link rel="manifest" href="manifest.json">
   <!-- Lecture du texte des photos (nouveau client en photo) dans le navigateur -->
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script>
+    // Un seul lecteur, préparé à l'avance et gardé (beaucoup plus rapide).
+    window.factuLecteur = null;
+    window.factuPreparerLecture = function () {
+      if (!window.factuLecteur && window.Tesseract) {
+        window.factuLecteur = Tesseract.createWorker('fra').catch(function (e) { window.factuLecteur = null; throw e; });
+      }
+      return window.factuLecteur;
+    };
+    window.factuLirePhoto = async function (src) {
+      var lecteur = await window.factuPreparerLecture();
+      var r = await lecteur.recognize(src);
+      return r.data.text;
+    };
+  </script>
 </head>
 <body>
   <!--
@@ -55,6 +70,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=20261210181630" async></script>
+  <script src="flutter_bootstrap.js?v=20261210210833" async></script>
 </body>
 </html>
