@@ -54,9 +54,49 @@
       }
       return window.factuLecteur;
     };
+    // Photo préparée avant lecture : bon sens (redressée), assez grande, en niveaux de gris
+    // avec un contraste renforcé. Le lecteur lit beaucoup mieux qu'avec la photo brute.
+    window.factuPreparerImage = function (src) {
+      return new Promise(function (ok) {
+        var img = new Image();
+        img.onload = function () {
+          try {
+            var w = img.naturalWidth, h = img.naturalHeight;
+            var echelle = Math.min(2400 / Math.max(w, h), 2);
+            if (Math.max(w, h) * echelle < 1600) echelle = 1600 / Math.max(w, h);
+            var c = document.createElement('canvas');
+            c.width = Math.round(w * echelle); c.height = Math.round(h * echelle);
+            var g = c.getContext('2d');
+            g.imageSmoothingQuality = 'high';
+            g.drawImage(img, 0, 0, c.width, c.height);
+            var d = g.getImageData(0, 0, c.width, c.height), p = d.data;
+            // Niveaux de gris + histogramme pour étirer le contraste (1 % le plus sombre → noir, 1 % le plus clair → blanc).
+            var hist = new Array(256).fill(0), n = p.length / 4;
+            for (var i = 0; i < p.length; i += 4) {
+              var y = (p[i] * 299 + p[i + 1] * 587 + p[i + 2] * 114) / 1000 | 0;
+              p[i] = y; hist[y]++;
+            }
+            var bas = 0, haut = 255, s = 0;
+            while (bas < 255 && (s += hist[bas]) < n * 0.01) bas++;
+            s = 0;
+            while (haut > 0 && (s += hist[haut]) < n * 0.01) haut--;
+            var e = Math.max(haut - bas, 1);
+            for (var j = 0; j < p.length; j += 4) {
+              var v = Math.max(0, Math.min(255, (p[j] - bas) * 255 / e));
+              p[j] = p[j + 1] = p[j + 2] = v;
+            }
+            g.putImageData(d, 0, 0);
+            ok(c);
+          } catch (err) { ok(src); }
+        };
+        img.onerror = function () { ok(src); };
+        img.src = src;
+      });
+    };
     window.factuLirePhoto = async function (src) {
       var lecteur = await window.factuPreparerLecture();
-      var r = await lecteur.recognize(src);
+      var image = await window.factuPreparerImage(src);
+      var r = await lecteur.recognize(image);
       return r.data.text;
     };
 
@@ -125,6 +165,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=20261211235953" async></script>
+  <script src="flutter_bootstrap.js?v=20261212003005" async></script>
 </body>
 </html>
