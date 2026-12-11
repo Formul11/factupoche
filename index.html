@@ -78,10 +78,26 @@
         r.maxAlternatives = 1;
         var texte = '';
         var fini = false;
+        // On refait le texte à partir de tous les résultats à chaque fois :
+        // l'iPhone renvoie plusieurs fois les mêmes morceaux (sinon, phrases en double).
+        var morceaux = [];
         r.onresult = function (ev) {
-          for (var i = ev.resultIndex; i < ev.results.length; i++) {
-            if (ev.results[i].isFinal) texte += ev.results[i][0].transcript;
+          morceaux = [];
+          for (var i = 0; i < ev.results.length; i++) {
+            if (ev.results[i].isFinal) morceaux.push(ev.results[i][0].transcript.trim());
           }
+          // Répétitions de l'iPhone : morceau déjà contenu dans le précédent (on l'ignore),
+          // ou qui reprend le précédent en plus long (il le remplace).
+          var garde = [];
+          morceaux.forEach(function (m) {
+            if (!m) return;
+            var avant = garde.length ? garde[garde.length - 1] : '';
+            var a = avant.toLowerCase(), b = m.toLowerCase();
+            if (avant && a.indexOf(b) !== -1) return;
+            if (avant && b.indexOf(a) === 0) { garde[garde.length - 1] = m; return; }
+            garde.push(m);
+          });
+          texte = garde.join(' ');
         };
         r.onerror = function (ev) {
           if (fini) return;
@@ -109,6 +125,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=20261211232249" async></script>
+  <script src="flutter_bootstrap.js?v=20261211233812" async></script>
 </body>
 </html>
