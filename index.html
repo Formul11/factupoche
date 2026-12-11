@@ -59,6 +59,45 @@
       var r = await lecteur.recognize(src);
       return r.data.text;
     };
+
+    // Dictée : micro de l'appli, dans la langue de l'appli (pas celle du clavier).
+    window.factuDicteeDisponible = function () {
+      return !!(window.SpeechRecognition || window.webkitSpeechRecognition);
+    };
+    window.factuDictee = null;
+    window.factuDicter = function (langue) {
+      return new Promise(function (ok, erreur) {
+        var R = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!R) { erreur('indisponible'); return; }
+        if (window.factuDictee) { try { window.factuDictee.abort(); } catch (e) {} }
+        var r = new R();
+        window.factuDictee = r;
+        r.lang = langue;
+        r.continuous = false;
+        r.interimResults = false;
+        r.maxAlternatives = 1;
+        var texte = '';
+        var fini = false;
+        r.onresult = function (ev) {
+          for (var i = ev.resultIndex; i < ev.results.length; i++) {
+            if (ev.results[i].isFinal) texte += ev.results[i][0].transcript;
+          }
+        };
+        r.onerror = function (ev) {
+          if (fini) return;
+          fini = true; window.factuDictee = null;
+          if (ev.error === 'no-speech' || ev.error === 'aborted') ok(texte); else erreur(ev.error || 'erreur');
+        };
+        r.onend = function () {
+          if (fini) return;
+          fini = true; window.factuDictee = null; ok(texte);
+        };
+        try { r.start(); } catch (e) { fini = true; window.factuDictee = null; erreur(String(e)); }
+      });
+    };
+    window.factuArreterDictee = function () {
+      if (window.factuDictee) { try { window.factuDictee.stop(); } catch (e) {} }
+    };
   </script>
 </head>
 <body>
@@ -70,6 +109,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=20261210232811" async></script>
+  <script src="flutter_bootstrap.js?v=20261211232249" async></script>
 </body>
 </html>
