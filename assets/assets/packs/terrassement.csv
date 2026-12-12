@@ -1,0 +1,84 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Installation et repli de chantier;Ft;1;300,00;20;Installation de chantier
+Transport aller-retour des engins par porte-engin;Ft;1;250,00;20;Installation de chantier
+Implantation et piquetage de l'emprise des travaux;Ft;1;180,00;20;Installation de chantier
+Déclarations DT-DICT et repérage des réseaux existants;Ft;1;90,00;20;Installation de chantier
+Détection des réseaux enterrés par appareil de détection;Ft;1;350,00;20;Installation de chantier
+Signalisation et balisage du chantier;Ft;1;80,00;20;Installation de chantier
+Clôture de chantier provisoire (barrières);ml;1;6,00;20;Installation de chantier
+Remise en état des abords en fin de chantier;Ft;1;200,00;20;Installation de chantier
+Débroussaillage du terrain et évacuation des végétaux;m²;1;3,00;20;Préparation du terrain
+Arrachage de haie et évacuation;ml;1;15,00;20;Préparation du terrain
+Dessouchage mécanique et évacuation de la souche;u;1;150,00;20;Préparation du terrain
+Démolition de dallage béton (épaisseur jusqu'à 15 cm);m²;1;18,00;20;Préparation du terrain
+Démolition de maçonnerie légère (muret, abri);m³;1;95,00;20;Préparation du terrain
+Dépose de bordures existantes;ml;1;8,00;20;Préparation du terrain
+Décapage de la terre végétale sur 20 à 30 cm, mise en stock sur site;m²;1;5,00;20;Préparation du terrain
+Déblai en pleine masse en terrain meuble, mise en dépôt sur site;m³;1;20,00;20;Terrassements généraux
+Déblai en pleine masse en terrain compact ou argileux, mise en dépôt sur site;m³;1;28,00;20;Terrassements généraux
+Déblai en terrain rocheux au brise-roche hydraulique;m³;1;80,00;20;Terrassements généraux
+Décaissement pour terrasse, allée ou dalle (30 à 50 cm);m²;1;18,00;20;Terrassements généraux
+Nivellement et réglage de plateforme;m²;1;9,00;20;Terrassements généraux
+Remblai en terre du site, réglage et compactage;m³;1;18,00;20;Terrassements généraux
+Régalage de la terre végétale stockée sur site;m²;1;3,50;20;Terrassements généraux
+Création de talus et réglage des pentes;m²;1;8,00;20;Terrassements généraux
+Compactage du fond de forme au rouleau vibrant;m²;1;3,00;20;Terrassements généraux
+Essai de portance à la plaque (laboratoire);u;1;300,00;20;Terrassements généraux
+Fouilles en rigole pour semelles filantes, terrain meuble;m³;1;32,00;20;Fouilles et fondations
+Fouilles en puits pour plots ou massifs;m³;1;42,00;20;Fouilles et fondations
+Terrassement pour piscine, mise en dépôt sur site;m³;1;38,00;20;Fouilles et fondations
+Blindage de fouille (profondeur supérieure à 1,30 m);m²;1;25,00;20;Fouilles et fondations
+Pompage et épuisement des eaux en fond de fouille;j;1;150,00;20;Fouilles et fondations
+Béton de propreté en fond de fouille (5 cm);m²;1;12,00;20;Fouilles et fondations
+Remblaiement périphérique des fondations en matériaux drainants;m³;1;45,00;20;Fouilles et fondations
+Tranchée mécanique jusqu'à 0,50 m de profondeur;ml;1;10,00;20;Tranchées et réseaux
+Tranchée mécanique de 0,50 à 0,80 m de profondeur (hors gel);ml;1;18,00;20;Tranchées et réseaux
+Tranchée mécanique de 0,80 à 1,20 m de profondeur;ml;1;28,00;20;Tranchées et réseaux
+Tranchée manuelle (accès impossible aux engins);ml;1;45,00;20;Tranchées et réseaux
+Lit de pose et enrobage des réseaux en sable;ml;1;8,00;20;Tranchées et réseaux
+Fourniture et pose de grillage avertisseur;ml;1;1,50;20;Tranchées et réseaux
+Fourniture et pose de fourreau TPC Ø 63 à 90 (électricité, télécom);ml;1;6,00;20;Tranchées et réseaux
+Fourniture et pose de canalisation PEHD eau potable Ø 25 à 32;ml;1;12,00;20;Tranchées et réseaux
+Fourniture et pose de canalisation PVC CR8 Ø 100 à 125 (eaux usées, eaux pluviales);ml;1;28,00;20;Tranchées et réseaux
+Fourniture et pose de regard béton 40x40 avec tampon;u;1;190,00;20;Tranchées et réseaux
+Raccordement au réseau public, partie privative;Ft;1;450,00;20;Tranchées et réseaux
+Remblaiement de tranchée en terre du site, compactage par couches;ml;1;8,00;20;Tranchées et réseaux
+Remblaiement de tranchée en grave GNT 0/31,5, compactage par couches;m³;1;38,00;20;Tranchées et réseaux
+Réfection de surface après tranchée (enrobé ou béton);ml;1;40,00;20;Tranchées et réseaux
+Drain périphérique PVC Ø 100 sous chaussette, géotextile et gravier compris;ml;1;45,00;20;Drainage et eaux pluviales
+Fourniture et pose de natte à excroissances sur mur enterré;m²;1;14,00;20;Drainage et eaux pluviales
+Fourniture et pose de regard de drainage avec couvercle;u;1;120,00;20;Drainage et eaux pluviales
+Fourniture et pose de caniveau avec grille;ml;1;55,00;20;Drainage et eaux pluviales
+Réalisation d'un puits d'infiltration (buses béton et gravier);u;1;1300,00;20;Drainage et eaux pluviales
+Terrassement et pose d'une cuve de récupération d'eau de pluie enterrée (cuve en sus);u;1;900,00;20;Drainage et eaux pluviales
+Terrassement et pose d'une fosse toutes eaux (fosse en sus);u;1;950,00;20;Drainage et eaux pluviales
+Tranchées d'épandage pour assainissement non collectif;ml;1;40,00;20;Drainage et eaux pluviales
+Fourniture et pose de géotextile anti-contaminant;m²;1;3,00;20;Accès, allées et plateformes
+Couche de forme en grave GNT 0/31,5 sur 20 cm, compactée;m²;1;14,00;20;Accès, allées et plateformes
+Empierrement en tout-venant 0/80, compacté;m³;1;38,00;20;Accès, allées et plateformes
+Couche de finition en gravillons concassés 6/10 sur 5 cm;m²;1;8,00;20;Accès, allées et plateformes
+Fourniture et pose de stabilisateur de graviers alvéolaire;m²;1;18,00;20;Accès, allées et plateformes
+Fourniture et pose de bordures béton sur fondation béton;ml;1;32,00;20;Accès, allées et plateformes
+Enrobé à chaud noir, épaisseur 5 cm, mise en œuvre manuelle;m²;1;38,00;20;Accès, allées et plateformes
+Chargement et évacuation des terres par camion 8x4, mise en décharge comprise;m³;1;28,00;20;Évacuation
+Évacuation des terres en benne, mise en décharge comprise;m³;1;40,00;20;Évacuation
+Évacuation de gravats inertes (béton, maçonnerie), mise en décharge comprise;m³;1;45,00;20;Évacuation
+Évacuation de déchets verts;m³;1;25,00;20;Évacuation
+Analyse de sol avant évacuation (acceptation en décharge);u;1;350,00;20;Évacuation
+Fourniture : sable 0/4, livré;t;1;38,00;20;Fournitures livrées
+Fourniture : grave GNT 0/31,5, livrée;t;1;28,00;20;Fournitures livrées
+Fourniture : tout-venant 0/80, livré;t;1;22,00;20;Fournitures livrées
+Fourniture : gravillons concassés 6/10, livrés;t;1;40,00;20;Fournitures livrées
+Fourniture : gravier drainant 20/40, livré;t;1;42,00;20;Fournitures livrées
+Fourniture : terre végétale criblée, livrée;m³;1;30,00;20;Fournitures livrées
+Mini-pelle jusqu'à 3 t avec chauffeur, à l'heure;h;1;75,00;20;Engins avec chauffeur et main-d'œuvre
+Mini-pelle jusqu'à 3 t avec chauffeur, à la journée;j;1;520,00;20;Engins avec chauffeur et main-d'œuvre
+Pelle hydraulique 8 t avec chauffeur, à l'heure;h;1;95,00;20;Engins avec chauffeur et main-d'œuvre
+Pelle hydraulique 8 t avec chauffeur, à la journée;j;1;680,00;20;Engins avec chauffeur et main-d'œuvre
+Tractopelle avec chauffeur, à la journée;j;1;550,00;20;Engins avec chauffeur et main-d'œuvre
+Camion benne 8x4 avec chauffeur, à l'heure;h;1;85,00;20;Engins avec chauffeur et main-d'œuvre
+Brise-roche hydraulique, en complément de la pelle;j;1;180,00;20;Engins avec chauffeur et main-d'œuvre
+Plaque vibrante ou rouleau compacteur;j;1;90,00;20;Engins avec chauffeur et main-d'œuvre
+Main-d'œuvre terrassier (taux horaire);h;1;45,00;20;Engins avec chauffeur et main-d'œuvre
+Main-d'œuvre manœuvre (taux horaire);h;1;38,00;20;Engins avec chauffeur et main-d'œuvre
+Frais de déplacement;Ft;1;60,00;20;Engins avec chauffeur et main-d'œuvre

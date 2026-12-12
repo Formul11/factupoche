@@ -1,0 +1,36 @@
+{
+  "packs": [
+    {
+      "id": "crepi-facade",
+      "nom": "Pack crépi façade",
+      "description": "Ravalement : échafaudage, préparation du support, fissures, enduits et crépis, peinture et imperméabilité de façade.",
+      "version": 1,
+      "prix": 9.99,
+      "fichier": "crepi-facade.csv"
+    },
+    {
+      "id": "espaces-verts",
+      "nom": "Pack espaces verts",
+      "description": "Paysagiste : débroussaillage, abattage, gazon, plantations, arrosage, allées, terrasses, clôtures et entretien.",
+      "version": 1,
+      "prix": 9.99,
+      "fichier": "espaces-verts.csv"
+    },
+    {
+      "id": "gros-oeuvre",
+      "nom": "Pack gros œuvre",
+      "description": "Maçonnerie : démolition, fondations, caves, dallages, murs, planchers, escaliers, ouvertures dans les murs porteurs.",
+      "version": 1,
+      "prix": 9.99,
+      "fichier": "gros-oeuvre.csv"
+    },
+    {
+      "id": "terrassement",
+      "nom": "Pack terrassement",
+      "description": "Terrassement et VRD : déblais, remblais, tranchées, réseaux, drainage, assainissement, empierrement et engins.",
+      "version": 1,
+      "prix": 9.99,
+      "fichier": "terrassement.csv"
+    }
+  ]
+}

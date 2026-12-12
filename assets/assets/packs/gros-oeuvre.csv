@@ -1,0 +1,108 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Installation et repli de chantier (base vie, outillage);Ft;1;800,00;20;Installation de chantier
+Branchement provisoire eau et électricité de chantier;Ft;1;350,00;20;Installation de chantier
+Location de WC de chantier, par mois;mois;1;120,00;20;Installation de chantier
+Clôture de chantier provisoire;ml;1;6,00;20;Installation de chantier
+Panneau de chantier (affichage du permis);u;1;60,00;20;Installation de chantier
+Implantation de l'ouvrage (piquetage et chaises);Ft;1;350,00;20;Installation de chantier
+Montage et démontage d'échafaudage, par m² de façade;m²;1;9,00;20;Installation de chantier
+Location d'échafaudage, par m² de façade et par semaine;m²/sem;1;1,20;20;Installation de chantier
+Nettoyage de fin de chantier;Ft;1;300,00;20;Installation de chantier
+Repérage amiante avant travaux (diagnostiqueur, prestation refacturée);Ft;1;450,00;20;Dépose et démolition de l'existant
+Démolition de cloison en plaques de plâtre, évacuation comprise;m²;1;18,00;20;Dépose et démolition de l'existant
+Démolition de cloison en briques ou carreaux de plâtre, évacuation comprise;m²;1;35,00;20;Dépose et démolition de l'existant
+Démolition de mur non porteur en parpaing ou brique, évacuation comprise;m²;1;45,00;20;Dépose et démolition de l'existant
+Démolition de mur porteur (hors étude et poutre), évacuation comprise;m²;1;140,00;20;Dépose et démolition de l'existant
+Démolition de dalle béton (jusqu'à 15 cm), évacuation comprise;m²;1;35,00;20;Dépose et démolition de l'existant
+Démolition de chape (jusqu'à 6 cm), évacuation comprise;m²;1;18,00;20;Dépose et démolition de l'existant
+Dépose de carrelage au sol, évacuation comprise;m²;1;20,00;20;Dépose et démolition de l'existant
+Dépose de menuiserie existante (fenêtre ou porte), évacuation comprise;u;1;60,00;20;Dépose et démolition de l'existant
+Démolition de conduit de cheminée maçonné, évacuation comprise;ml;1;90,00;20;Dépose et démolition de l'existant
+Démolition d'escalier béton, évacuation comprise;u;1;800,00;20;Dépose et démolition de l'existant
+Démolition d'annexe maçonnée (garage, appentis), par m² au sol, évacuation comprise;m²;1;70,00;20;Dépose et démolition de l'existant
+Location et enlèvement d'une benne à gravats;u;1;380,00;20;Dépose et démolition de l'existant
+Évacuation de gravats, mise en décharge comprise;m³;1;45,00;20;Dépose et démolition de l'existant
+Décapage de la terre végétale;m²;1;5,00;20;Terrassement et fondations
+Fouilles en rigole pour semelles filantes;m³;1;32,00;20;Terrassement et fondations
+Évacuation des terres, mise en décharge comprise;m³;1;28,00;20;Terrassement et fondations
+Béton de propreté en fond de fouille (5 cm);m²;1;12,00;20;Terrassement et fondations
+Gros béton de rattrapage en fond de fouille;m³;1;160,00;20;Terrassement et fondations
+Semelle filante en béton armé 50 x 30 cm, ferraillage compris;ml;1;95,00;20;Terrassement et fondations
+Semelle isolée en béton armé, ferraillage compris;u;1;220,00;20;Terrassement et fondations
+Longrine en béton armé, ferraillage compris;ml;1;110,00;20;Terrassement et fondations
+Mur de soubassement en blocs à bancher remplis de béton;m²;1;95,00;20;Terrassement et fondations
+Arase étanche au mortier hydrofuge;ml;1;12,00;20;Terrassement et fondations
+Enduit bitumineux d'imperméabilisation sur soubassement;m²;1;12,00;20;Terrassement et fondations
+Drain périphérique PVC Ø 100 sous chaussette, gravier compris;ml;1;45,00;20;Terrassement et fondations
+Remblaiement périphérique des fondations;m³;1;30,00;20;Terrassement et fondations
+Terrassement en pleine masse pour cave ou sous-sol, mise en dépôt sur site;m³;1;25,00;20;Cave et sous-sol
+Talutage ou blindage des parois de fouille;m²;1;25,00;20;Cave et sous-sol
+Pompage et rabattement de nappe pendant les travaux;j;1;150,00;20;Cave et sous-sol
+Radier en béton armé (20 à 25 cm), ferraillage compris;m²;1;110,00;20;Cave et sous-sol
+Mur de cave enterré en blocs à bancher armés et remplis de béton;m²;1;105,00;20;Cave et sous-sol
+Mur de cave enterré en béton banché armé (20 cm);m²;1;130,00;20;Cave et sous-sol
+Traitement des reprises de bétonnage (joint hydrogonflant);ml;1;15,00;20;Cave et sous-sol
+Membrane d'étanchéité bitumineuse soudée sur mur enterré;m²;1;45,00;20;Cave et sous-sol
+Fourniture et pose de natte à excroissances sur mur enterré;m²;1;14,00;20;Cave et sous-sol
+Drain en pied de mur de cave, gravier drainant et géotextile compris;ml;1;55,00;20;Cave et sous-sol
+Remblaiement drainant en gravier contre les murs enterrés;m³;1;45,00;20;Cave et sous-sol
+Puisard avec pompe de relevage, fourniture et pose;u;1;1200,00;20;Cave et sous-sol
+Cuvelage intérieur par mortier d'étanchéité;m²;1;55,00;20;Cave et sous-sol
+Plancher haut de cave en poutrelles et hourdis béton, étaiement et dalle de compression compris;m²;1;95,00;20;Cave et sous-sol
+Plancher haut de cave en poutrelles et entrevous isolants, étaiement et dalle de compression compris;m²;1;110,00;20;Cave et sous-sol
+Escalier de cave en béton coulé en place;u;1;2800,00;20;Cave et sous-sol
+Fourniture et pose de saut-de-loup préfabriqué;u;1;350,00;20;Cave et sous-sol
+Création d'un soupirail dans un mur existant;u;1;450,00;20;Cave et sous-sol
+Fourniture et pose de grille de ventilation de cave;u;1;45,00;20;Cave et sous-sol
+Cour anglaise en béton armé;u;1;3000,00;20;Cave et sous-sol
+Reprise en sous-œuvre pour création de cave sous maison existante;ml;1;2000,00;20;Cave et sous-sol
+Excavation manuelle ou en micro-engin sous maison existante;m³;1;120,00;20;Cave et sous-sol
+Plus-value pour évacuation des terres en accès difficile (convoyeur, brouette);m³;1;40,00;20;Cave et sous-sol
+Hérisson en pierres concassées sur 20 cm, compacté;m²;1;18,00;20;Dallages et planchers bas
+Film polyane sous dallage;m²;1;2,00;20;Dallages et planchers bas
+Isolant sous dallage, polystyrène extrudé 80 mm;m²;1;22,00;20;Dallages et planchers bas
+Dallage béton armé sur terre-plein, 12 cm, treillis soudé compris;m²;1;65,00;20;Dallages et planchers bas
+Murs de vide sanitaire en parpaing, grilles de ventilation comprises;m²;1;70,00;20;Dallages et planchers bas
+Plancher poutrelles et hourdis béton 16+4 sur vide sanitaire, dalle de compression comprise;m²;1;90,00;20;Dallages et planchers bas
+Plancher poutrelles et hourdis isolants sur vide sanitaire, dalle de compression comprise;m²;1;105,00;20;Dallages et planchers bas
+Chape ciment 5 cm;m²;1;35,00;20;Dallages et planchers bas
+Bande de désolidarisation périphérique;ml;1;3,00;20;Dallages et planchers bas
+Mur en parpaing creux 20 cm;m²;1;70,00;20;Élévation des murs
+Mur de refend en parpaing 15 cm;m²;1;58,00;20;Élévation des murs
+Mur en brique alvéolaire terre cuite 20 cm;m²;1;80,00;20;Élévation des murs
+Mur en brique monomur 30 à 37,5 cm;m²;1;115,00;20;Élévation des murs
+Mur en béton cellulaire 25 à 30 cm;m²;1;95,00;20;Élévation des murs
+Mur en béton banché;m²;1;90,00;20;Élévation des murs
+Chaînage horizontal en béton armé;ml;1;35,00;20;Élévation des murs
+Chaînage vertical en béton armé;ml;1;30,00;20;Élévation des murs
+Linteau en béton armé;ml;1;55,00;20;Élévation des murs
+Poteau en béton armé;ml;1;85,00;20;Élévation des murs
+Poutre en béton armé coulée en place;ml;1;150,00;20;Élévation des murs
+Fourniture et pose d'appui de fenêtre en béton préfabriqué;u;1;90,00;20;Élévation des murs
+Fourniture et pose de seuil de porte en béton préfabriqué;u;1;110,00;20;Élévation des murs
+Pignon en maçonnerie;m²;1;75,00;20;Élévation des murs
+Chaînage rampant de pignon en béton armé;ml;1;40,00;20;Élévation des murs
+Conduit de cheminée en boisseaux;ml;1;110,00;20;Élévation des murs
+Plancher d'étage poutrelles et hourdis béton 16+4, étaiement et dalle de compression compris;m²;1;95,00;20;Planchers d'étage et escaliers
+Plancher en prédalles béton avec dalle de compression;m²;1;110,00;20;Planchers d'étage et escaliers
+Dalle pleine en béton armé coulée en place (16 à 20 cm);m²;1;140,00;20;Planchers d'étage et escaliers
+Trémie d'escalier (chevêtre et coffrage);u;1;450,00;20;Planchers d'étage et escaliers
+Escalier béton droit coulé en place;u;1;3500,00;20;Planchers d'étage et escaliers
+Escalier béton quart tournant coulé en place;u;1;4500,00;20;Planchers d'étage et escaliers
+Balcon en béton armé;m²;1;320,00;20;Planchers d'étage et escaliers
+Étude de structure par bureau d'études (prestation refacturée);Ft;1;650,00;20;Ouvertures et reprises
+Étaiement provisoire;Ft;1;350,00;20;Ouvertures et reprises
+Ouverture dans mur porteur jusqu'à 1 m de large, poutre et reprises comprises;u;1;1700,00;20;Ouvertures et reprises
+Ouverture dans mur porteur de 2 à 4 m de large, poutre acier et reprises comprises;u;1;4500,00;20;Ouvertures et reprises
+Fourniture et pose de poutre acier (IPN ou HEB);ml;1;250,00;20;Ouvertures et reprises
+Création d'une baie dans mur non porteur, linteau compris;u;1;650,00;20;Ouvertures et reprises
+Agrandissement d'une ouverture de fenêtre;u;1;1200,00;20;Ouvertures et reprises
+Rebouchage d'une ouverture en parpaing;m²;1;75,00;20;Ouvertures et reprises
+Reprise en sous-œuvre par passes alternées;ml;1;800,00;20;Ouvertures et reprises
+Carottage de mur jusqu'à Ø 150 mm;u;1;90,00;20;Ouvertures et reprises
+Main-d'œuvre maçon (taux horaire);h;1;48,00;20;Main-d'œuvre et divers
+Main-d'œuvre manœuvre (taux horaire);h;1;38,00;20;Main-d'œuvre et divers
+Béton prêt à l'emploi livré en toupie;m³;1;160,00;20;Main-d'œuvre et divers
+Pompe à béton avec opérateur, par coulage;Ft;1;550,00;20;Main-d'œuvre et divers
+Mini-pelle avec chauffeur, à l'heure;h;1;75,00;20;Main-d'œuvre et divers
+Frais de déplacement;Ft;1;60,00;20;Main-d'œuvre et divers
