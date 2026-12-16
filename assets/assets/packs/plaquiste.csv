@@ -1,0 +1,50 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Protection du chantier;Ft;1;80,00;10;Dépose et préparation
+Dépose de cloison en plaques de plâtre, évacuation comprise;m²;1;18,00;10;Dépose et préparation
+Dépose de cloison en carreaux de plâtre ou briques plâtrières, évacuation comprise;m²;1;35,00;10;Dépose et préparation
+Dépose de doublage ou de faux plafond existant, évacuation comprise;m²;1;15,00;10;Dépose et préparation
+Cloison de distribution 72/48, 1 plaque BA13 par face, laine 45 mm, bandes comprises;m²;1;45,00;10;Cloisons
+Cloison hydrofuge pour pièce humide, bandes comprises;m²;1;50,00;10;Cloisons
+Cloison 98/48, 2 plaques par face, laine 45 mm, bandes comprises;m²;1;62,00;10;Cloisons
+Cloison coupe-feu en plaques feu, bandes comprises;m²;1;65,00;10;Cloisons
+Cloison acoustique haute performance (plaques phoniques, double laine), bandes comprises;m²;1;75,00;10;Cloisons
+Cloison cintrée, bandes comprises;m²;1;90,00;10;Cloisons
+Cloison en carreaux de plâtre 7 cm;m²;1;55,00;10;Cloisons
+Plus-value plaque hydrofuge;m²;1;4,00;10;Cloisons
+Plus-value plaque haute dureté (résistance aux chocs);m²;1;6,00;10;Cloisons
+Renfort pour charge lourde (meuble suspendu, téléviseur, WC suspendu);u;1;35,00;10;Cloisons
+Réservation et renfort pour bloc-porte;u;1;45,00;10;Cloisons
+Doublage collé BA13 sans isolant, bandes comprises;m²;1;28,00;10;Doublages et isolation des murs
+Doublage hydrofuge en pièce humide, bandes comprises;m²;1;40,00;10;Doublages et isolation des murs
+Doublage collé isolant PSE 13+100, bandes comprises;m²;1;38,00;10;Doublages et isolation des murs
+Doublage sur ossature, laine minérale 100 mm, bandes comprises;m²;1;48,00;10;Doublages et isolation des murs
+Contre-cloison acoustique sur mur mitoyen, bandes comprises;m²;1;55,00;10;Doublages et isolation des murs
+Doublage collé isolant PSE graphité 13+120 (R >= 3,7), bandes comprises;m²;1;50,00;5,5;Doublages et isolation des murs
+Doublage sur ossature, laine minérale 140 mm (R >= 3,7) et pare-vapeur, bandes comprises;m²;1;60,00;5,5;Doublages et isolation des murs
+Doublage sur ossature, isolant biosourcé (R >= 3,7) et pare-vapeur, bandes comprises;m²;1;75,00;5,5;Doublages et isolation des murs
+Habillage des tableaux et retours de fenêtres;ml;1;25,00;10;Doublages et isolation des murs
+Faux plafond suspendu BA13 sur ossature, sans isolant, bandes comprises;m²;1;50,00;10;Plafonds
+Faux plafond hydrofuge, bandes comprises;m²;1;55,00;10;Plafonds
+Plafond acoustique en plaques perforées;m²;1;70,00;10;Plafonds
+Plafond démontable en dalles 60x60;m²;1;40,00;10;Plafonds
+Faux plafond suspendu sous combles perdus avec isolant (R >= 7), bandes comprises;m²;1;75,00;5,5;Plafonds
+Plafond rampant sous toiture avec isolant (R >= 6) et pare-vapeur, bandes comprises;m²;1;80,00;5,5;Plafonds
+Isolation de combles perdus par soufflage (R >= 7);m²;1;28,00;5,5;Plafonds
+Coffrage de poutre ou de gaine;ml;1;45,00;10;Plafonds
+Caisson ou soffite pour spots ou ruban LED;ml;1;55,00;10;Plafonds
+Trappe de visite, fourniture et pose;u;1;90,00;10;Plafonds
+Découpe et renfort pour spot encastré;u;1;12,00;10;Plafonds
+Bandes et joints seuls (plaques déjà posées);m²;1;9,00;10;Bandes, enduits et finitions
+Enduit de surfaçage complet (finition soignée avant peinture laquée);m²;1;12,00;10;Bandes, enduits et finitions
+Cornière ou baguette d'angle métallique;ml;1;6,00;10;Bandes, enduits et finitions
+Joint acrylique en périphérie;ml;1;3,00;10;Bandes, enduits et finitions
+Réparation localisée de plaque de plâtre (trou, fissure);u;1;90,00;10;Bandes, enduits et finitions
+Remplacement de plaque de plâtre abîmée;m²;1;45,00;10;Bandes, enduits et finitions
+Niche murale en plaques de plâtre;u;1;250,00;10;Aménagements en plaques de plâtre
+Coffrage de bâti-support WC ou de tuyauteries;u;1;250,00;10;Aménagements en plaques de plâtre
+Muret ou demi-cloison en plaques de plâtre;ml;1;120,00;10;Aménagements en plaques de plâtre
+Main-d'œuvre plaquiste (taux horaire);h;1;45,00;10;Main-d'œuvre et divers
+Main-d'œuvre aide (taux horaire);h;1;32,00;10;Main-d'œuvre et divers
+Location d'échafaudage roulant intérieur;j;1;50,00;10;Main-d'œuvre et divers
+Évacuation des déchets de chantier;Ft;1;120,00;10;Main-d'œuvre et divers
+Frais de déplacement;Ft;1;40,00;10;Main-d'œuvre et divers

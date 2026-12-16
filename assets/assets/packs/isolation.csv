@@ -1,0 +1,51 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Visite technique et calcul de l'épaisseur d'isolant nécessaire;Ft;1;120,00;10;Diagnostic et préparation
+Test d'étanchéité à l'air (infiltrométrie);u;1;450,00;10;Diagnostic et préparation
+Dépose et évacuation d'ancien isolant en combles (travaux induits);m²;1;8,00;5,5;Diagnostic et préparation
+Dépose et évacuation d'ancien doublage isolant (travaux induits);m²;1;15,00;5,5;Diagnostic et préparation
+Nettoyage des combles avant isolation (travaux induits);m²;1;3,00;5,5;Diagnostic et préparation
+Évacuation des déchets de chantier;Ft;1;150,00;10;Diagnostic et préparation
+Soufflage de laine de verre en combles perdus (R >= 7);m²;1;22,00;5,5;Combles perdus
+Soufflage de laine de roche en combles perdus (R >= 7);m²;1;27,00;5,5;Combles perdus
+Soufflage d'ouate de cellulose en combles perdus (R >= 7);m²;1;30,00;5,5;Combles perdus
+Isolation en rouleaux déroulés en 2 couches croisées (R >= 7);m²;1;32,00;5,5;Combles perdus
+Pare-vapeur sous isolant en combles perdus (travaux induits);m²;1;8,00;5,5;Combles perdus
+Rehausse et isolation de la trappe d'accès (travaux induits);u;1;120,00;5,5;Combles perdus
+Capot de protection pour spot encastré (travaux induits);u;1;15,00;5,5;Combles perdus
+Écart au feu autour du conduit de cheminée (travaux induits);u;1;80,00;5,5;Combles perdus
+Repérage et rehausse des gaines de VMC (travaux induits);Ft;1;60,00;5,5;Combles perdus
+Passerelle d'accès en combles;ml;1;30,00;10;Combles perdus
+Isolation sous rampants en laine minérale (R >= 6) avec pare-vapeur, hors parement;m²;1;50,00;5,5;Combles aménageables et toiture
+Isolation sous rampants en polyuréthane (R >= 6), hors parement;m²;1;65,00;5,5;Combles aménageables et toiture
+Isolation sous rampants en laine de bois (R >= 6) avec pare-vapeur, hors parement;m²;1;70,00;5,5;Combles aménageables et toiture
+Isolation de toiture par l'extérieur (sarking, R >= 6);m²;1;180,00;5,5;Combles aménageables et toiture
+Isolation de toiture-terrasse (R >= 4,5) avec étanchéité;m²;1;160,00;5,5;Combles aménageables et toiture
+Parement en plaques de plâtre sous rampants, bandes comprises;m²;1;35,00;10;Combles aménageables et toiture
+Doublage collé isolant PSE graphité 13+120 (R >= 3,7), bandes comprises;m²;1;50,00;5,5;Murs par l'intérieur
+Doublage sur ossature, laine minérale (R >= 3,7) et pare-vapeur, parement et bandes compris;m²;1;60,00;5,5;Murs par l'intérieur
+Doublage sur ossature, isolant biosourcé (R >= 3,7) et pare-vapeur, parement et bandes compris;m²;1;75,00;5,5;Murs par l'intérieur
+Insufflation d'isolant dans un mur creux;m²;1;30,00;10;Murs par l'intérieur
+ITE sous enduit en polystyrène expansé (R >= 3,7);m²;1;150,00;5,5;Murs par l'extérieur (ITE)
+ITE sous enduit en laine de roche (R >= 3,7);m²;1;170,00;5,5;Murs par l'extérieur (ITE)
+ITE sous enduit en fibre de bois (R >= 3,7);m²;1;185,00;5,5;Murs par l'extérieur (ITE)
+ITE sous bardage bois (R >= 3,7);m²;1;210,00;5,5;Murs par l'extérieur (ITE)
+ITE sous bardage composite ou fibres-ciment (R >= 3,7);m²;1;220,00;5,5;Murs par l'extérieur (ITE)
+Retours d'isolant en tableaux et reprise des appuis pour ITE (travaux induits);ml;1;45,00;5,5;Murs par l'extérieur (ITE)
+Dépose et repose d'équipements de façade pour ITE (travaux induits);u;1;25,00;5,5;Murs par l'extérieur (ITE)
+Montage et démontage d'échafaudage pour ITE, par m² de façade;m²;1;9,00;5,5;Murs par l'extérieur (ITE)
+Location d'échafaudage pour ITE, par m² de façade et par semaine;m²/sem;1;1,20;5,5;Murs par l'extérieur (ITE)
+Isolation en sous-face de dalle (cave, garage) par panneaux PSE ou XPS (R >= 3);m²;1;40,00;5,5;Planchers bas
+Isolation en sous-face de dalle par projection de polyuréthane (R >= 3);m²;1;40,00;5,5;Planchers bas
+Isolation en sous-face de dalle par flocage de laine minérale (R >= 3);m²;1;32,00;5,5;Planchers bas
+Isolation de vide sanitaire par projection de polyuréthane (R >= 3);m²;1;50,00;5,5;Planchers bas
+Isolation sur dalle sous chape en panneaux polyuréthane (R >= 3);m²;1;45,00;5,5;Planchers bas
+Parement en sous-face d'isolant (plafond de garage);m²;1;25,00;10;Planchers bas
+Membrane frein-vapeur hygrovariable, adhésifs compris;m²;1;10,00;5,5;Étanchéité à l'air et acoustique
+Traitement des fuites d'air (manchons, adhésifs, mastic);Ft;1;250,00;5,5;Étanchéité à l'air et acoustique
+Isolation phonique par insufflation dans une cloison existante;m²;1;35,00;10;Étanchéité à l'air et acoustique
+Isolation phonique de plancher intermédiaire (sous-couche résiliente);m²;1;25,00;10;Étanchéité à l'air et acoustique
+Plafond acoustique suspendu avec laine minérale;m²;1;65,00;10;Étanchéité à l'air et acoustique
+Calorifugeage des tuyaux de chauffage et d'eau chaude;ml;1;18,00;5,5;Calorifugeage
+Isolation de ballon d'eau chaude (jaquette isolante);u;1;90,00;5,5;Calorifugeage
+Main-d'œuvre isolateur (taux horaire);h;1;45,00;10;Main-d'œuvre et divers
+Frais de déplacement;Ft;1;50,00;10;Main-d'œuvre et divers

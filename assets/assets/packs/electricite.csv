@@ -1,0 +1,75 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Diagnostic de l'installation électrique existante;Ft;1;150,00;10;Diagnostic et dépose
+Repérage et étiquetage des circuits;Ft;1;120,00;10;Diagnostic et dépose
+Dépose de l'ancien tableau à fusibles, évacuation comprise;u;1;120,00;10;Diagnostic et dépose
+Dépose d'anciens câbles et appareillages, évacuation comprise;m²;1;3,00;10;Diagnostic et dépose
+Rénovation électrique complète aux normes NF C 15-100 (tableau, câblage, appareillage);m²;1;110,00;10;Rénovation et installation complète
+Rénovation électrique partielle (une partie des circuits conservée);m²;1;75,00;10;Rénovation et installation complète
+Installation électrique neuve (construction);m²;1;95,00;10;Rénovation et installation complète
+Mise en sécurité de l'installation (terre, différentiels, suppression des dangers);Ft;1;1200,00;10;Rénovation et installation complète
+Tableau électrique 1 rangée équipé, fourniture et pose;u;1;600,00;10;Tableau et protections
+Tableau électrique 2 rangées équipé, fourniture et pose;u;1;900,00;10;Tableau et protections
+Tableau électrique 3 rangées équipé, fourniture et pose;u;1;1200,00;10;Tableau et protections
+Tableau électrique 4 rangées équipé, fourniture et pose;u;1;1600,00;10;Tableau et protections
+Gaine technique de logement (GTL);u;1;350,00;10;Tableau et protections
+Tableau divisionnaire pour garage ou annexe;u;1;650,00;10;Tableau et protections
+Interrupteur différentiel 30 mA type A ou AC;u;1;150,00;10;Tableau et protections
+Disjoncteur divisionnaire supplémentaire;u;1;45,00;10;Tableau et protections
+Parafoudre;u;1;250,00;10;Tableau et protections
+Contacteur heures creuses;u;1;120,00;10;Tableau et protections
+Coffret de communication (VDI);u;1;350,00;10;Tableau et protections
+Mise à la terre (piquet, barrette de coupure, liaisons);Ft;1;450,00;10;Tableau et protections
+Liaison équipotentielle de salle de bain;Ft;1;150,00;10;Tableau et protections
+Création d'un circuit spécialisé (lave-linge, lave-vaisselle, four, sèche-linge);u;1;220,00;10;Circuits et points
+Création d'un circuit 32 A pour plaque de cuisson;u;1;280,00;10;Circuits et points
+Création d'un circuit pour chauffe-eau avec contacteur;u;1;300,00;10;Circuits et points
+Création d'un circuit pour radiateurs avec fil pilote;u;1;250,00;10;Circuits et points
+Création d'une prise de courant 16 A encastrée;u;1;95,00;10;Circuits et points
+Création d'une prise de courant double;u;1;120,00;10;Circuits et points
+Création d'une prise extérieure étanche;u;1;130,00;10;Circuits et points
+Création d'un point lumineux avec interrupteur simple;u;1;130,00;10;Circuits et points
+Création d'un point lumineux en va-et-vient;u;1;170,00;10;Circuits et points
+Création d'un point lumineux sur télérupteur et boutons poussoirs;u;1;180,00;10;Circuits et points
+Création d'une prise RJ45;u;1;90,00;10;Circuits et points
+Création d'une prise TV;u;1;90,00;10;Circuits et points
+Saignée et rebouchage pour pose encastrée;ml;1;22,00;10;Circuits et points
+Pose de goulotte ou moulure (pose apparente);ml;1;18,00;10;Circuits et points
+Câble et gaine supplémentaires au-delà de 10 m;ml;1;8,00;10;Circuits et points
+Remplacement de prise ou interrupteur;u;1;45,00;10;Appareillage et éclairage
+Plus-value appareillage design (par point);u;1;15,00;10;Appareillage et éclairage
+Variateur, fourniture et pose;u;1;80,00;10;Appareillage et éclairage
+Interrupteur connecté ou module domotique, fourniture et pose;u;1;110,00;10;Appareillage et éclairage
+Spot LED encastré, découpe comprise, fourniture et pose;u;1;75,00;10;Appareillage et éclairage
+Plafonnier ou applique LED, fourniture et pose;u;1;120,00;10;Appareillage et éclairage
+Pose de luminaire fourni par le client;u;1;60,00;10;Appareillage et éclairage
+Ruban LED avec alimentation, fourniture et pose;ml;1;45,00;10;Appareillage et éclairage
+Détecteur de présence, fourniture et pose;u;1;120,00;10;Appareillage et éclairage
+Éclairage extérieur (applique ou borne), fourniture et pose;u;1;180,00;10;Appareillage et éclairage
+Projecteur LED extérieur avec détecteur, fourniture et pose;u;1;150,00;10;Appareillage et éclairage
+Sonnette ou carillon, fourniture et pose;u;1;80,00;10;Appareillage et éclairage
+Pose et raccordement de radiateur électrique fourni par le client;u;1;120,00;10;Chauffage électrique et eau chaude
+Pose et raccordement de sèche-serviettes électrique fourni par le client;u;1;120,00;10;Chauffage électrique et eau chaude
+Programmateur fil pilote ou gestionnaire d'énergie, fourniture et pose;u;1;250,00;5,5;Chauffage électrique et eau chaude
+Raccordement électrique de chauffe-eau;u;1;90,00;10;Chauffage électrique et eau chaude
+VMC simple flux autoréglable, fourniture et pose;u;1;650,00;10;Ventilation
+VMC simple flux hygroréglable, fourniture et pose;u;1;1100,00;5,5;Ventilation
+VMC double flux, fourniture et pose;u;1;4500,00;5,5;Ventilation
+Bouche d'extraction supplémentaire;u;1;60,00;10;Ventilation
+Remplacement de moteur de VMC;u;1;280,00;10;Ventilation
+Entretien de VMC (nettoyage des bouches, contrôle);u;1;120,00;10;Ventilation
+Borne de recharge wallbox 7,4 kW jusqu'à 10 m du tableau, fourniture et pose;u;1;1350,00;5,5;Recharge, sécurité et communication
+Câble supplémentaire pour borne de recharge au-delà de 10 m;ml;1;35,00;5,5;Recharge, sécurité et communication
+Prise renforcée pour véhicule électrique, fourniture et pose;u;1;550,00;10;Recharge, sécurité et communication
+Interphone audio, fourniture et pose;u;1;350,00;10;Recharge, sécurité et communication
+Visiophone, fourniture et pose;u;1;550,00;10;Recharge, sécurité et communication
+Alarme sans fil (centrale, 2 détecteurs, sirène), fourniture et pose;u;1;900,00;10;Recharge, sécurité et communication
+Détecteur de fumée, fourniture et pose;u;1;45,00;10;Recharge, sécurité et communication
+Attestation de conformité Consuel (constitution du dossier et frais);Ft;1;220,00;10;Conformité et dépannage
+Déplacement et diagnostic de dépannage;Ft;1;70,00;10;Conformité et dépannage
+Recherche de panne;h;1;60,00;10;Conformité et dépannage
+Remplacement de disjoncteur défectueux;u;1;90,00;10;Conformité et dépannage
+Majoration pour intervention le soir, le week-end ou un jour férié;Ft;1;80,00;10;Conformité et dépannage
+Main-d'œuvre électricien (taux horaire);h;1;50,00;10;Main-d'œuvre et divers
+Main-d'œuvre aide (taux horaire);h;1;35,00;10;Main-d'œuvre et divers
+Petites fournitures (boîtes, connecteurs, chevilles);Ft;1;40,00;10;Main-d'œuvre et divers
+Frais de déplacement;Ft;1;40,00;10;Main-d'œuvre et divers

@@ -1,0 +1,71 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Visite technique et dimensionnement de l'installation;Ft;1;150,00;10;Étude et dépose de l'existant
+Calcul des déperditions pièce par pièce;Ft;1;350,00;10;Étude et dépose de l'existant
+Dépose d'une ancienne chaudière et évacuation;u;1;350,00;10;Étude et dépose de l'existant
+Dépose et évacuation d'une cuve à fioul aérienne;u;1;500,00;10;Étude et dépose de l'existant
+Dégazage et neutralisation d'une cuve à fioul enterrée;u;1;900,00;10;Étude et dépose de l'existant
+Dépose d'un ancien radiateur et bouchonnage;u;1;40,00;10;Étude et dépose de l'existant
+Dépose d'un ancien poêle ou insert et évacuation;u;1;250,00;10;Étude et dépose de l'existant
+Vidange et remplissage de l'installation;Ft;1;120,00;10;Étude et dépose de l'existant
+PAC air/eau bi-bloc 8 kW chauffage seul, fourniture, pose et mise en service;u;1;11000,00;5,5;Pompes à chaleur
+PAC air/eau 11 à 14 kW avec ballon d'eau chaude intégré, fourniture, pose et mise en service;u;1;14000,00;5,5;Pompes à chaleur
+PAC air/eau monobloc 8 kW, fourniture, pose et mise en service;u;1;9500,00;5,5;Pompes à chaleur
+PAC géothermique sol/eau avec capteurs horizontaux, fourniture, pose et mise en service;u;1;17000,00;5,5;Pompes à chaleur
+PAC air/air réversible mono-split 2,5 à 3,5 kW, fourniture, pose et mise en service;u;1;2200,00;5,5;Pompes à chaleur
+PAC air/air réversible multi-split 3 unités intérieures, fourniture, pose et mise en service;u;1;6000,00;5,5;Pompes à chaleur
+PAC air/air réversible gainable, fourniture, pose et mise en service;u;1;8500,00;5,5;Pompes à chaleur
+Unité intérieure supplémentaire pour PAC air/air;u;1;900,00;5,5;Pompes à chaleur
+Dalle ou support pour unité extérieure (plots antivibratiles);u;1;180,00;5,5;Pompes à chaleur
+Liaison frigorifique supplémentaire au-delà de 5 m;ml;1;45,00;5,5;Pompes à chaleur
+Goulotte de finition pour liaisons frigorifiques;ml;1;18,00;5,5;Pompes à chaleur
+Chaudière gaz à condensation murale, fourniture, pose et mise en service;u;1;3800,00;20;Chaudières
+Chaudière gaz à condensation avec ballon d'eau chaude, fourniture, pose et mise en service;u;1;5200,00;20;Chaudières
+Kit ventouse concentrique pour chaudière gaz;u;1;350,00;20;Chaudières
+Neutraliseur de condensats pour chaudière gaz;u;1;180,00;20;Chaudières
+Chaudière à granulés avec silo, fourniture, pose et mise en service;u;1;15500,00;5,5;Chaudières
+Chaudière bois bûches avec ballon tampon, fourniture, pose et mise en service;u;1;9000,00;5,5;Chaudières
+Silo textile pour granulés;u;1;1200,00;5,5;Chaudières
+Poêle à granulés 8 kW, fourniture, pose et mise en service (hors conduit);u;1;3800,00;5,5;Poêles, inserts et conduits
+Poêle à granulés étanche ou canalisable, fourniture, pose et mise en service (hors conduit);u;1;5500,00;5,5;Poêles, inserts et conduits
+Poêle à bois bûches, fourniture et pose (hors conduit);u;1;3200,00;5,5;Poêles, inserts et conduits
+Insert à bûches dans cheminée existante, fourniture et pose (hors tubage);u;1;3200,00;5,5;Poêles, inserts et conduits
+Insert à granulés dans cheminée existante, fourniture et pose (hors tubage);u;1;4200,00;5,5;Poêles, inserts et conduits
+Conduit de fumée isolé inox double paroi;ml;1;200,00;10;Poêles, inserts et conduits
+Sortie de toit avec solin d'étanchéité;u;1;450,00;10;Poêles, inserts et conduits
+Tubage inox flexible d'un conduit existant;ml;1;85,00;10;Poêles, inserts et conduits
+Raccordement du poêle au conduit et plaque d'étanchéité;Ft;1;250,00;10;Poêles, inserts et conduits
+Plaque de protection de sol;u;1;150,00;10;Poêles, inserts et conduits
+Ramonage de conduit avec certificat;u;1;70,00;10;Poêles, inserts et conduits
+Radiateur à eau acier à panneaux, fourniture, pose et raccordement;u;1;450,00;10;Émetteurs de chaleur
+Radiateur à eau basse température, fourniture, pose et raccordement;u;1;650,00;10;Émetteurs de chaleur
+Sèche-serviettes à eau, fourniture, pose et raccordement;u;1;550,00;10;Émetteurs de chaleur
+Sèche-serviettes électrique, fourniture et pose;u;1;400,00;10;Émetteurs de chaleur
+Radiateur électrique à inertie, fourniture et pose;u;1;650,00;10;Émetteurs de chaleur
+Plancher chauffant hydraulique (isolant, tubes, fixations), hors chape;m²;1;45,00;10;Émetteurs de chaleur
+Collecteur de plancher chauffant avec vannes, fourniture et pose;u;1;650,00;10;Émetteurs de chaleur
+Plancher chauffant électrique, hors chape;m²;1;55,00;10;Émetteurs de chaleur
+Chape fluide pour plancher chauffant;m²;1;28,00;10;Émetteurs de chaleur
+Création d'un point de chauffage (alimentation d'un radiateur);u;1;380,00;10;Réseau et régulation
+Remplacement de circulateur;u;1;450,00;10;Réseau et régulation
+Remplacement de vase d'expansion;u;1;280,00;10;Réseau et régulation
+Pose de filtre magnétique ou pot à boues;u;1;280,00;10;Réseau et régulation
+Désembouage d'un circuit de radiateurs;Ft;1;550,00;10;Réseau et régulation
+Désembouage d'un plancher chauffant;Ft;1;650,00;10;Réseau et régulation
+Équilibrage hydraulique du réseau;Ft;1;250,00;10;Réseau et régulation
+Calorifugeage des tuyaux de chauffage;ml;1;18,00;5,5;Réseau et régulation
+Fourniture et pose de robinet thermostatique;u;1;75,00;5,5;Réseau et régulation
+Fourniture et pose de thermostat d'ambiance programmable ou connecté;u;1;280,00;5,5;Réseau et régulation
+Régulation par sonde extérieure;u;1;350,00;5,5;Réseau et régulation
+Chauffe-eau thermodynamique 200 à 270 L, fourniture, pose et mise en service;u;1;3200,00;5,5;Eau chaude sanitaire
+Chauffe-eau électrique 200 L, fourniture et pose;u;1;1100,00;10;Eau chaude sanitaire
+Groupe de sécurité, fourniture et pose;u;1;90,00;10;Eau chaude sanitaire
+Entretien annuel de chaudière gaz avec attestation;u;1;120,00;10;Entretien et dépannage
+Entretien de pompe à chaleur avec attestation;u;1;180,00;10;Entretien et dépannage
+Entretien annuel de poêle à granulés;u;1;150,00;10;Entretien et dépannage
+Entretien annuel de chaudière à granulés;u;1;250,00;10;Entretien et dépannage
+Contrôle d'étanchéité du circuit frigorifique;u;1;120,00;10;Entretien et dépannage
+Déplacement pour dépannage;Ft;1;80,00;10;Entretien et dépannage
+Main-d'œuvre chauffagiste (taux horaire);h;1;55,00;10;Main-d'œuvre et divers
+Main-d'œuvre aide (taux horaire);h;1;38,00;10;Main-d'œuvre et divers
+Petites fournitures (raccords, visserie, joints);Ft;1;60,00;10;Main-d'œuvre et divers
+Frais de déplacement;Ft;1;50,00;10;Main-d'œuvre et divers

@@ -31,6 +31,102 @@
       "version": 1,
       "prix": 35,
       "fichier": "terrassement.csv"
+    },
+    {
+      "id": "isolation",
+      "nom": "Pack isolation",
+      "description": "Isolation thermique : combles perdus et aménageables, toiture, murs par l'intérieur et par l'extérieur (ITE), planchers bas, étanchéité à l'air et calorifugeage.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "isolation.csv"
+    },
+    {
+      "id": "plaquiste",
+      "nom": "Pack plaquiste",
+      "description": "Plâtrerie sèche : cloisons, doublages isolants, faux plafonds, bandes et enduits, coffrages et niches en plaques de plâtre.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "plaquiste.csv"
+    },
+    {
+      "id": "peinture-decoration",
+      "nom": "Pack peinture et décoration",
+      "description": "Peintre : préparation des supports, murs, plafonds et boiseries, papiers peints, enduits décoratifs et forfaits par pièce.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "peinture-decoration.csv"
+    },
+    {
+      "id": "portes-interieures",
+      "nom": "Pack portes intérieures",
+      "description": "Menuiserie intérieure : blocs-portes, portes coulissantes et à galandage, création d'ouvertures, quincaillerie et finitions.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "portes-interieures.csv"
+    },
+    {
+      "id": "electricite",
+      "nom": "Pack électricité",
+      "description": "Électricien : rénovation aux normes NF C 15-100, tableau, prises et éclairage, VMC, borne de recharge, Consuel et dépannage.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "electricite.csv"
+    },
+    {
+      "id": "meubles-interieurs",
+      "nom": "Pack meubles intérieurs",
+      "description": "Agenceur : placards, bibliothèques, meubles TV, bureaux et verrières sur mesure, montage et accrochage de meubles du commerce.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "meubles-interieurs.csv"
+    },
+    {
+      "id": "cuisine",
+      "nom": "Pack cuisine",
+      "description": "Cuisiniste : dépose, meubles, plans de travail, crédences, évier et robinetterie, pose et raccordement de l'électroménager.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "cuisine.csv"
+    },
+    {
+      "id": "agencement-chambre-sdb",
+      "nom": "Pack agencement chambre et salle de bain",
+      "description": "Agencement : placards et dressings, têtes de lit, meubles vasques sur mesure, miroirs et montage de mobilier en kit.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "agencement-chambre-sdb.csv"
+    },
+    {
+      "id": "fenetres",
+      "nom": "Pack fenêtres",
+      "description": "Menuiserie extérieure : fenêtres PVC, aluminium et bois, baies coulissantes, fenêtres de toit, volets, vitrages et réparations.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "fenetres.csv"
+    },
+    {
+      "id": "sanitaire",
+      "nom": "Pack sanitaire",
+      "description": "Plombier : réseaux d'eau, WC, lavabos, douches et baignoires, robinetterie, chauffe-eau, accessibilité et dépannage.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "sanitaire.csv"
+    },
+    {
+      "id": "chauffage",
+      "nom": "Pack chauffage",
+      "description": "Chauffagiste : pompes à chaleur, chaudières, poêles et inserts, radiateurs, plancher chauffant, régulation et entretien.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "chauffage.csv"
+    },
+    {
+      "id": "chapes-et-sols",
+      "nom": "Pack chapes et sols",
+      "description": "Carreleur et solier : dépose des sols, ragréage, chapes, carrelage, parquet, sols souples, béton ciré et résine.",
+      "version": 1,
+      "prix": 35,
+      "fichier": "chapes-et-sols.csv"
     }
   ]
 }

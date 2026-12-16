@@ -1,0 +1,94 @@
+﻿Désignation;Unité;Quantité;PU HT;TVA;Catégorie
+Coupure et vidange de l'installation;Ft;1;60,00;10;Dépose de l'existant
+Dépose de WC, évacuation comprise;u;1;70,00;10;Dépose de l'existant
+Dépose de lavabo ou vasque, évacuation comprise;u;1;60,00;10;Dépose de l'existant
+Dépose de meuble de salle de bain, évacuation comprise;u;1;60,00;10;Dépose de l'existant
+Dépose de baignoire acrylique ou acier, évacuation comprise;u;1;180,00;10;Dépose de l'existant
+Dépose de baignoire en fonte, évacuation comprise;u;1;300,00;10;Dépose de l'existant
+Dépose de cabine ou receveur de douche, évacuation comprise;u;1;150,00;10;Dépose de l'existant
+Dépose d'évier, évacuation comprise;u;1;60,00;10;Dépose de l'existant
+Dépose de chauffe-eau, évacuation comprise;u;1;90,00;10;Dépose de l'existant
+Dépose d'ancienne tuyauterie (plomb, acier galvanisé);ml;1;8,00;10;Dépose de l'existant
+Bouchonnage d'une arrivée ou d'une évacuation;u;1;35,00;10;Dépose de l'existant
+Création d'un point d'eau (eau froide et eau chaude);u;1;280,00;10;Réseaux d'alimentation et d'évacuation
+Création d'une évacuation PVC Ø 32 à 40;u;1;180,00;10;Réseaux d'alimentation et d'évacuation
+Création d'une évacuation WC PVC Ø 100;u;1;250,00;10;Réseaux d'alimentation et d'évacuation
+Alimentation en tube PER ou multicouche;ml;1;18,00;10;Réseaux d'alimentation et d'évacuation
+Alimentation en tube cuivre;ml;1;30,00;10;Réseaux d'alimentation et d'évacuation
+Évacuation PVC Ø 32 à 50;ml;1;18,00;10;Réseaux d'alimentation et d'évacuation
+Évacuation PVC Ø 100;ml;1;28,00;10;Réseaux d'alimentation et d'évacuation
+Remplacement de canalisation en plomb;ml;1;45,00;10;Réseaux d'alimentation et d'évacuation
+Nourrice ou collecteur de distribution, fourniture et pose;u;1;250,00;10;Réseaux d'alimentation et d'évacuation
+Remplacement de vanne d'arrêt générale;u;1;120,00;10;Réseaux d'alimentation et d'évacuation
+Réducteur de pression, fourniture et pose;u;1;220,00;10;Réseaux d'alimentation et d'évacuation
+Saignée dans mur et rebouchage;ml;1;25,00;10;Réseaux d'alimentation et d'évacuation
+Station de relevage des eaux usées, fourniture et pose;u;1;950,00;10;Réseaux d'alimentation et d'évacuation
+WC à poser, fourniture et pose;u;1;420,00;10;WC
+WC suspendu avec bâti-support, cuvette et plaque de commande, fourniture et pose;u;1;950,00;10;WC
+Coffrage et habillage du bâti-support en plaques hydrofuges;u;1;250,00;10;WC
+Pose seule de WC suspendu (matériel fourni par le client);u;1;450,00;10;WC
+Pose seule de WC à poser (matériel fourni par le client);u;1;180,00;10;WC
+WC broyeur, fourniture et pose;u;1;750,00;10;WC
+Lave-mains, fourniture et pose;u;1;320,00;10;WC
+Abattant lavant, fourniture et pose (prise électrique en sus);u;1;650,00;10;WC
+Remplacement de mécanisme de chasse d'eau (WC à poser);u;1;140,00;10;WC
+Remplacement de mécanisme de chasse d'eau (WC suspendu);u;1;220,00;10;WC
+Remplacement d'abattant;u;1;60,00;10;WC
+Lavabo sur colonne, fourniture et pose;u;1;320,00;10;Lavabos, vasques et cuisine
+Meuble vasque 80 cm avec miroir, fourniture et pose;u;1;750,00;10;Lavabos, vasques et cuisine
+Meuble double vasque 120 cm avec miroir, fourniture et pose;u;1;1300,00;10;Lavabos, vasques et cuisine
+Pose seule de meuble vasque (matériel fourni par le client);u;1;220,00;10;Lavabos, vasques et cuisine
+Évier inox ou résine, fourniture et pose;u;1;380,00;10;Lavabos, vasques et cuisine
+Raccordement de lave-vaisselle ou lave-linge (arrivée et évacuation);u;1;120,00;10;Lavabos, vasques et cuisine
+Receveur extra-plat 90x90 à 120x90 avec bonde, fourniture et pose;u;1;550,00;10;Douches et baignoires
+Receveur extra-plat grande dimension (jusqu'à 160x90) avec bonde, fourniture et pose;u;1;800,00;10;Douches et baignoires
+Receveur à carreler pour douche à l'italienne, fourniture et pose;u;1;900,00;10;Douches et baignoires
+Caniveau de douche linéaire, fourniture et pose;u;1;450,00;10;Douches et baignoires
+Étanchéité sous carrelage de la zone douche (SEL ou natte);m²;1;45,00;10;Douches et baignoires
+Paroi de douche fixe (walk-in), fourniture et pose;u;1;520,00;10;Douches et baignoires
+Porte de douche coulissante ou pivotante, fourniture et pose;u;1;650,00;10;Douches et baignoires
+Pose seule de paroi de douche (matériel fourni par le client);u;1;200,00;10;Douches et baignoires
+Cabine de douche intégrale, fourniture et pose;u;1;1600,00;10;Douches et baignoires
+Colonne de douche thermostatique, fourniture et pose;u;1;380,00;10;Douches et baignoires
+Baignoire acrylique 170x70 avec tablier, fourniture et pose;u;1;950,00;10;Douches et baignoires
+Baignoire îlot, fourniture et pose;u;1;2200,00;10;Douches et baignoires
+Pose seule de baignoire (matériel fourni par le client);u;1;350,00;10;Douches et baignoires
+Remplacement d'une baignoire par une douche (dépose, évacuation, receveur extra-plat, paroi, mitigeur), hors carrelage;Ft;1;2800,00;10;Douches et baignoires
+Réfection des joints silicone sanitaires;ml;1;12,00;10;Douches et baignoires
+Mitigeur de lavabo, fourniture et pose;u;1;180,00;10;Robinetterie
+Mitigeur d'évier, fourniture et pose;u;1;200,00;10;Robinetterie
+Mitigeur thermostatique de douche, fourniture et pose;u;1;260,00;10;Robinetterie
+Mitigeur thermostatique bain-douche, fourniture et pose;u;1;300,00;10;Robinetterie
+Robinetterie encastrée (corps et façade), fourniture et pose;u;1;650,00;10;Robinetterie
+Pose seule de robinetterie (matériel fourni par le client);u;1;80,00;10;Robinetterie
+Remplacement de cartouche de mitigeur;u;1;95,00;10;Robinetterie
+Robinet extérieur antigel, fourniture et pose;u;1;180,00;10;Robinetterie
+Chauffe-eau électrique 100 L, fourniture et pose;u;1;750,00;10;Eau chaude sanitaire
+Chauffe-eau électrique 200 L, fourniture et pose;u;1;1100,00;10;Eau chaude sanitaire
+Chauffe-eau électrique 300 L, fourniture et pose;u;1;1350,00;10;Eau chaude sanitaire
+Chauffe-eau thermodynamique 200 à 270 L, fourniture, pose et mise en service;u;1;3200,00;5,5;Eau chaude sanitaire
+Chauffe-eau instantané électrique sous évier, fourniture et pose;u;1;350,00;10;Eau chaude sanitaire
+Groupe de sécurité, fourniture et pose;u;1;90,00;10;Eau chaude sanitaire
+Remplacement de résistance ou thermostat de chauffe-eau;u;1;160,00;10;Eau chaude sanitaire
+Détartrage de chauffe-eau;u;1;150,00;10;Eau chaude sanitaire
+Adoucisseur d'eau, fourniture, pose et mise en service;u;1;1600,00;10;Traitement de l'eau
+Filtre anti-impuretés, fourniture et pose;u;1;180,00;10;Traitement de l'eau
+Entretien annuel d'adoucisseur;u;1;120,00;10;Traitement de l'eau
+Receveur de douche de plain-pied antidérapant, fourniture et pose;u;1;750,00;10;Accessibilité
+WC surélevé, fourniture et pose;u;1;520,00;10;Accessibilité
+Barre d'appui, fourniture et pose;u;1;90,00;10;Accessibilité
+Siège de douche rabattable mural, fourniture et pose;u;1;220,00;10;Accessibilité
+Lavabo accessible en fauteuil roulant, fourniture et pose;u;1;480,00;10;Accessibilité
+Déplacement et diagnostic;Ft;1;70,00;10;Dépannage
+Recherche de fuite non destructive (caméra thermique, gaz traceur);Ft;1;350,00;10;Dépannage
+Réparation de fuite sur raccord accessible;u;1;120,00;10;Dépannage
+Débouchage manuel au furet (évier, lavabo, WC);u;1;120,00;10;Dépannage
+Débouchage de canalisation par hydrocurage haute pression;u;1;280,00;10;Dépannage
+Inspection de canalisation par caméra;u;1;220,00;10;Dépannage
+Remplacement de siphon;u;1;70,00;10;Dépannage
+Remplacement de flexible;u;1;50,00;10;Dépannage
+Majoration pour intervention le soir, le week-end ou un jour férié;Ft;1;80,00;10;Dépannage
+Main-d'œuvre plombier (taux horaire);h;1;50,00;10;Main-d'œuvre et divers
+Main-d'œuvre aide (taux horaire);h;1;35,00;10;Main-d'œuvre et divers
+Petites fournitures (raccords, joints, colliers);Ft;1;40,00;10;Main-d'œuvre et divers
+Frais de déplacement;Ft;1;40,00;10;Main-d'œuvre et divers
