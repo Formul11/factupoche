@@ -3,7 +3,7 @@
     "short_name": "FactuPoche",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#2458BE",
+    "background_color": "#F6F8FB",
     "theme_color": "#2458BE",
     "description": "Devis et factures depuis le téléphone",
     "orientation": "portrait-primary",
