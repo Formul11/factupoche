@@ -78205,7 +78205,7 @@ $S:0}
 A.Mk.prototype={
 a6(){return new A.akE(A.a9Z(0,1))}}
 A.akE.prototype={
-J(a){var s,r,q,p,o,n=this,m=null,l=A.aZ("assets/images/logo.png",192,m,48,m,48),k=A.e("FactuPoche",B.r),j=A.U(a).ok.e,i=t.p
+J(a){var s,r,q,p,o,n=this,m=null,l=A.aZ("assets/images/logo_pastel.png",192,m,48,m,48),k=A.e("FactuPoche",B.r),j=A.U(a).ok.e,i=t.p
 j=A.c1(A.b([l,B.lZ,A.q(k,m,m,m,m,j==null?m:j.b1g(B.bb,B.n8),m,m,m)],i),B.U,B.h3,B.Y,0)
 k=A.b([],i)
 for(l=[new A.aw("logo_signer",A.e("Le devis sur le chantier",B.r),A.e(u.kk,B.r)),new A.aw("doc_facture_electronique",A.e("La facture en un geste",B.r),A.e(u.M,B.r)),new A.aw("logo_banque",A.e("Combien d\xe9clarer \xe0 l'URSSAF",B.r),A.e(u.e2,B.r))],s=0;s<3;++s){r=l[s]
